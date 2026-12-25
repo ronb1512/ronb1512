@@ -3,7 +3,7 @@
 
   **"Engineering high-availability systems where code meets infrastructure."**
   
-  *18-year-old focusing on AWS Cloud Architecture, IaC, and Scalable DevOps Pipelines, Along with low-level systems development and research.*
+  *Focusing on AWS Cloud Architecture, IaC, and Scalable DevOps Pipelines, Along with low-level systems development and research.*
 </div>
 
 
